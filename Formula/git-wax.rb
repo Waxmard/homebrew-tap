@@ -1,8 +1,8 @@
 class GitWax < Formula
   desc "Git workflow tools, mostly LLM-powered"
   homepage "https://github.com/Waxmard/git-wax"
-  url "https://github.com/Waxmard/git-wax/archive/refs/tags/v8.0.0.tar.gz"
-  sha256 "237218aa2d8713430c0c431f02b2c62a1a00652f759df799afc7893330140e73"
+  url "https://github.com/Waxmard/git-wax/archive/refs/tags/v8.1.0.tar.gz"
+  sha256 "b111920aa0847e69cac80b05f47832cc33592a59e67e532bea2a89c246bd279c"
   license "MIT"
 
   depends_on "python3"
